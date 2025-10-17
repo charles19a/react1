@@ -1,0 +1,51 @@
+1. React Basics (Must Know)
+
+Function components & JSX ✅
+
+Props & state ✅
+
+Conditional rendering (if, ternary) ✅
+
+Lists rendering (.map()) ✅
+
+Event handling (onClick, onChange) ✅
+
+2. React Hooks (Beginner Level)
+
+useState ✅
+
+useEffect (basic, e.g., fetch API on load) ✅
+
+3. Routing
+
+Basic React Router (navigate between pages)
+
+4. Forms
+
+Controlled components (input, textarea, checkbox)
+
+5. Basic Component Communication
+
+Parent → child via props
+
+Child → parent via callback function
+
+6. CSS / Styling
+
+Inline styles, CSS modules, or basic Tailwind/Bootstrap
+
+7. API Integration (Beginner)
+
+Fetch or Axios to get data from server
+
+Display data using .map()
+
+🔹 Skills Often Nice-to-Have
+
+Context API (simple global state)
+
+Basic understanding of useRef
+
+Simple project deployment (Netlify / Vercel)
+
+Git version control
